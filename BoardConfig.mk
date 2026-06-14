@@ -40,8 +40,6 @@ TARGET_USERIMAGES_USE_EXT4 := true
 BOARD_HAS_NO_REAL_SDCARD := true
 
 # TWRP specific build flags
-RECOVERY_VARIANT := twrp
-ALLOW_MISSING_DEPENDENCIES=true
 TW_THEME := portrait_hdpi
 RECOVERY_SDCARD_ON_DATA := true
 TARGET_RECOVERY_FSTAB := $(DEVICE_PATH)/recovery/root/etc/recovery.fstab
