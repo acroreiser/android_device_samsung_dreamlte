@@ -18,3 +18,6 @@ LOCAL_PATH := device/samsung/dreamlte/
 
 include $(call all-makefiles-under,$(LOCAL_PATH))
 PRODUCT_MAKEFILES := $(LOCAL_DIR)/omni_dreamlte.mk
+
+COMMON_LUNCH_CHOICES := \
+    omni_dreamlte-eng
