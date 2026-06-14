@@ -82,6 +82,10 @@ ifeq ($(TARGET_DEVICE),dream2lte)
 TARGET_PREBUILT_KERNEL := $(DEVICE_PATH)/kernel-dream2lte
 BOARD_MKBOOTIMG_ARGS := --kernel_offset 0x00008000 --ramdisk_offset 0x01000000 --tags_offset 0x00000100 --dt $(DEVICE_PATH)/dtb-dream2lte
 endif
+ifeq ($(TARGET_DEVICE),greatlte)
+TARGET_PREBUILT_KERNEL := $(DEVICE_PATH)/kernel-greatlte
+BOARD_MKBOOTIMG_ARGS := --kernel_offset 0x00008000 --ramdisk_offset 0x01000000 --tags_offset 0x00000100 --dt $(DEVICE_PATH)/dtb-greatlte
+endif
 
 # Include
 TARGET_SPECIFIC_HEADER_PATH := $(DEVICE_PATH)/include
