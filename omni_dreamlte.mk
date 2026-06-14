@@ -20,6 +20,9 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/aosp_base_telephony.mk)
 # Inherit from our custom product configuration
 $(call inherit-product, vendor/twrp/config/common.mk)
 
+PRODUCT_PROPERTY_OVERRIDES += \
+    keymaster_ver=3.0
+
 # Logging
 PRODUCT_VENDOR_PROPERTIES += \
     ro.logd.kernel=false
