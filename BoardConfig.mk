@@ -74,8 +74,14 @@ BOARD_ALWAYS_INSECURE := true
 # Kernel
 BOARD_KERNEL_BASE := 0x10000000
 BOARD_KERNEL_PAGESIZE := 2048
-TARGET_PREBUILT_KERNEL := $(DEVICE_PATH)/kernel
-BOARD_MKBOOTIMG_ARGS := --kernel_offset 0x00008000 --ramdisk_offset 0x01000000 --tags_offset 0x00000100 --dt $(DEVICE_PATH)/dtb
+ifeq ($(TARGET_DEVICE),dreamlte)
+TARGET_PREBUILT_KERNEL := $(DEVICE_PATH)/kernel-dreamlte
+BOARD_MKBOOTIMG_ARGS := --kernel_offset 0x00008000 --ramdisk_offset 0x01000000 --tags_offset 0x00000100 --dt $(DEVICE_PATH)/dtb-dreamlte
+endif
+ifeq ($(TARGET_DEVICE),dream2lte)
+TARGET_PREBUILT_KERNEL := $(DEVICE_PATH)/kernel-dream2lte
+BOARD_MKBOOTIMG_ARGS := --kernel_offset 0x00008000 --ramdisk_offset 0x01000000 --tags_offset 0x00000100 --dt $(DEVICE_PATH)/dtb-dream2lte
+endif
 
 # Include
 TARGET_SPECIFIC_HEADER_PATH := $(DEVICE_PATH)/include
