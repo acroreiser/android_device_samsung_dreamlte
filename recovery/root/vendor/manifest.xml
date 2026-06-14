@@ -1,0 +1,9 @@
+<!--
+    Input:
+        manifest.xml
+-->
+<manifest version="2.0" type="device" target-level="legacy">
+    <sepolicy>
+        <version>30.0</version>
+    </sepolicy>
+</manifest>
