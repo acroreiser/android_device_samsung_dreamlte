@@ -61,6 +61,12 @@ TW_USE_NEW_MINADBD := true
 
 BOARD_RAMDISK_USE_XZ := true
 
+# Logging.
+# Also look for logd patch in patches/ subdir
+TARGET_USES_LOGD := true
+TWRP_INCLUDE_LOGCAT := true
+TWRP_EVENT_LOGGING := true
+
 # Kernel
 BOARD_KERNEL_BASE := 0x10000000
 BOARD_KERNEL_PAGESIZE := 2048
